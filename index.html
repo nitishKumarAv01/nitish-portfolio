@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nitish Kumar is a creative frontend engineer building scalable, expressive digital interfaces with Angular, React, and TypeScript." />
+    <meta name="theme-color" content="#080808" />
+    <title>Nitish Kumar — Creative Frontend Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23eee9dc'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='%23080808'%3ENK%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Nitish Kumar, home">
+        <span class="brand-mark">NK</span><span class="brand-status">Available for ideas <i></i></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img class="hero-art" src="assets/hero-illustrated.png" alt="Illustrated portrait of Nitish surrounded by interface design fragments" />
+        <div class="hero-copy reveal">
+          <p class="eyebrow">01 / Bengaluru, India</p>
+          <h1>Creative<br /><span>Frontend</span><br />Engineer.</h1>
+          <p class="intro">I engineer interfaces where <strong>design, motion, and code</strong> work together.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore work <span>↘</span></a>
+            <a class="button button-quiet" href="#" data-soon>Résumé coming soon <span>↓</span></a>
+          </div>
+        </div>
+        <p class="scroll-note">Scroll to inspect <span>↓</span></p>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div>ANGULAR · REACT · TYPESCRIPT · INTERACTION · SYSTEMS · ANGULAR · REACT · TYPESCRIPT · INTERACTION · SYSTEMS ·&nbsp;</div>
+      </div>
+
+      <section class="work section" id="work">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / Selected systems</p>
+          <h2>Work that moves<br />business forward.</h2>
+          <p>Enterprise complexity, shaped into calm and usable interfaces.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project reveal">
+            <div class="project-visual invoice-visual" aria-hidden="true">
+              <div class="fake-window"><span></span><span></span><span></span><div class="doc-lines"></div><div class="scan-line"></div></div>
+              <b>01</b>
+            </div>
+            <div class="project-copy"><p class="project-meta">Angular · TypeScript · OCR</p><h3>Enterprise Invoice Processing</h3><p>A document workflow for invoice creation, validation, previews, approvals, and secure processing.</p><button class="text-link" type="button" data-soon>Case study coming soon <span>↗</span></button></div>
+          </article>
+
+          <article class="project project-reverse reveal">
+            <div class="project-visual procurement-visual" aria-hidden="true">
+              <div class="grid-card"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="orbit"></div><b>02</b>
+            </div>
+            <div class="project-copy"><p class="project-meta">Angular · REST APIs · Workflows</p><h3>Procurement & Purchase Orders</h3><p>Order tracking, ASN processing, invoice matching, billing, RFQ/RFX/RFI, and auctions in one scalable system.</p><button class="text-link" type="button" data-soon>Case study coming soon <span>↗</span></button></div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-visual grid-visual" aria-hidden="true">
+              <div class="table-art"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><b>03</b>
+            </div>
+            <div class="project-copy"><p class="project-meta">Angular · NgRx · Components</p><h3>Reusable Angular Grid</h3><p>A shared data framework supporting sorting, filtering, pagination, frozen columns, and deep customization.</p><button class="text-link" type="button" data-soon>Case study coming soon <span>↗</span></button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="about-sticker reveal" aria-hidden="true">4+<small>YEARS<br />BUILDING</small></div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">03 / Behind the interface</p>
+          <h2>Engineering discipline.<br /><em>Designer curiosity.</em></h2>
+          <p>I’m Nitish, a frontend engineer who enjoys turning complicated workflows into clear, responsive experiences. I build reusable architectures, sweat the interaction details, and help teams ship with confidence.</p>
+          <p>Currently working across enterprise products with Angular, TypeScript, RxJS, NgRx, REST APIs, Keycloak, PWAs, and a growing React toolkit.</p>
+        </div>
+        <div class="skill-cloud reveal" aria-label="Skills">
+          <span>Angular</span><span>TypeScript</span><span>React</span><span>RxJS</span><span>NgRx</span><span>Figma</span><span>SCSS</span><span>REST APIs</span><span>PWA</span><span>Keycloak</span>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <p class="eyebrow reveal">04 / Let’s create</p>
+        <h2 class="reveal">Have an interface<br />that needs <span>energy?</span></h2>
+        <div class="contact-row reveal">
+          <a href="mailto:avnitishkumar0@gmail.com">avnitishkumar0@gmail.com <span>↗</span></a>
+          <div class="socials"><a href="http://www.linkedin.com/in/nitish-kumar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="#" data-soon>GitHub soon</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer><a href="#home">Nitish Kumar © 2026</a><p>Designed in curiosity. Built with intent.</p><a href="#home">Back to top ↑</a></footer>
+    <div class="toast" role="status" aria-live="polite">This link will be connected later.</div>
+  </body>
+</html>
